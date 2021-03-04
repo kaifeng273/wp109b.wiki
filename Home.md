@@ -1,16 +1,3 @@
-<!DOCTYPE html>
-<html>
-<head>
-<title>Page Title</title>
-</head>
-<body>
-
-<h1>This is a Heading</h1>
-<p>This is a paragraph.</p>
-
-<a href="https://www.w3schools.com/html/default.asp" 
-title="Home"
->Back to Home</a>
-
-</body>
-</html>
+#我的課程筆記
+##第一周
+*[第一周](week.md)
