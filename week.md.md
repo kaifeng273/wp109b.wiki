@@ -14,14 +14,13 @@
 <a href="https://www.w3schools.com/html/default.asp" 
 title="Home"
 >this is a links</a>
-```
-
 
 </body>
 </html>
 ```
 ## markdown
 * [wiki範例](markdown.md)
+```html
 # 一级標題
 
 ## 二级標題
