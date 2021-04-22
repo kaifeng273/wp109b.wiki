@@ -2,3 +2,4 @@
 * [第二周](week2.md)
 * [第三周](week3.md)
 * [第四周](week4.md)
+* [第六周](week6.md)
