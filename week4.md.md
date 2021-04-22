@@ -16,6 +16,7 @@ first-child第一個變
 ::first-latter第一個字母變
 ::first-line第一個行變
 opacity透明度
+transition 所需時間
 transbox
 border-radius圓弧框
 
