@@ -14,5 +14,18 @@ console.log("add(3,5)=", add(3,5), " sub(7,2)=", sub(7,2));
 +會連在一起
 ,會有空格
 
+微分
+function df(f, x) {
+  var dx = 0.001;
+  var dy = f(x+dx) - f(x);
+  return dy/dx;
+
+each
+function each(a, f) {
+  for (var i in a) {
+    f(a[i]);
+  }
+}
+}
 
 ```
